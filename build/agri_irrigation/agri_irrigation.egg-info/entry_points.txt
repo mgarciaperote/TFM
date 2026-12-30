@@ -1,2 +1,0 @@
-[console_scripts]
-irrigation_valve_node = agri_irrigation.irrigation_valve_node:main

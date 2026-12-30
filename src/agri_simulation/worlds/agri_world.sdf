@@ -162,7 +162,7 @@
 
     <include>
       <uri>
-         file:///home/maria/agri_ws/src/agri_simulation/models/agri_robot/model.sdf
+         file:///home/mery_200000/agri_ws/src/agri_simulation/models/agri_robot/model.sdf
        </uri>
     </include>
 
